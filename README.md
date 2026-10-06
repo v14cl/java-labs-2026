@@ -6,6 +6,7 @@ Hard tasks are excluded.
 ## Completed labs
 
 - Lab 1: implemented in lab01/
+- Lab 2: implemented in lab02/
 
 ## Build
 
