@@ -9,6 +9,7 @@ Hard tasks are excluded.
 - Lab 2: implemented in lab02/
 - Lab 3: implemented in lab03/
 - Lab 4: implemented in lab04/
+- Lab 5: implemented in lab05/
 
 ## Build
 
