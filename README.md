@@ -12,6 +12,7 @@ Hard tasks are excluded.
 - Lab 5: implemented in lab05/
 - Lab 6: implemented in lab06/
 - Lab 7: implemented in lab07/
+- Lab 8: implemented in lab08/
 
 ## Build
 
