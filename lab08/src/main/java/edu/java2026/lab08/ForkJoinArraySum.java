@@ -5,7 +5,6 @@ import java.util.Objects;
 import java.util.concurrent.ForkJoinPool;
 import java.util.concurrent.RecursiveTask;
 
-/** Middle task 1: exactly one million random integers in [0, 100]. */
 public final class ForkJoinArraySum {
     private ForkJoinArraySum() {}
 

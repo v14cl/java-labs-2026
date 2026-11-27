@@ -4,7 +4,6 @@ import java.util.Comparator;
 import java.util.function.IntPredicate;
 import java.util.stream.IntStream;
 
-/** Simple variant 6 for list number 16, implemented with lambdas and streams. */
 public final class LambdaPrimeSearch {
     private LambdaPrimeSearch() {}
 

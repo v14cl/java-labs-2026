@@ -12,6 +12,5 @@ public final class Main {
         Road road = new Road();
         road.addCarToRoad(bus); road.addCarToRoad(taxi); road.addCarToRoad(fireEngine); road.addCarToRoad(policeCar);
         System.out.println("Passengers on road: " + road.getCountOfHumans());
-        // fireEngine.board(new Passenger("Anna")); // Does not compile: requires Firefighter.
     }
 }

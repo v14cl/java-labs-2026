@@ -5,7 +5,6 @@ import java.io.IOException;
 import java.io.Writer;
 import java.util.Objects;
 
-/** Shifts UTF-16 code units by the key code, modulo 65536. */
 public final class EncryptingWriter extends FilterWriter {
     private final char key;
     public EncryptingWriter(Writer output, char key) { super(output); this.key = key; }

@@ -27,7 +27,6 @@ public final class CipherFiles {
                 || (Files.exists(destination) && Files.isSameFile(source, destination)))
             throw new IllegalArgumentException("Choose different source and destination files");
     }
-    // Shifted UTF-16 values may be isolated surrogates, so store raw two-byte code units.
     private static final class BinaryWriter extends Writer {
         private final DataOutputStream stream;
         BinaryWriter(OutputStream stream) { this.stream = new DataOutputStream(new BufferedOutputStream(stream)); }

@@ -3,7 +3,6 @@ package edu.java2026.lab09;
 import java.util.Objects;
 
 public final class Bank {
-    /** Returns false for insufficient funds. All validation precedes balance changes. */
     public boolean transfer(Account from, Account to, int amount) {
         Objects.requireNonNull(from); Objects.requireNonNull(to);
         if (amount <= 0) throw new IllegalArgumentException("Transfer amount must be positive");

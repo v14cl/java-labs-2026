@@ -9,7 +9,6 @@ import java.util.Optional;
 
 public final class WordLines {
     private WordLines() {}
-    /** Returns the first maximum, including an empty line; empty files return Optional.empty(). */
     public static Optional<String> findMaximum(Path path) throws IOException {
         String result = null;
         int maximum = -1;

@@ -19,7 +19,6 @@ public final class Translator {
         dictionary.put(key, value);
     }
 
-    /** Unknown words, punctuation, and whitespace are preserved verbatim. */
     public String translate(String phrase) {
         Matcher matcher = ENGLISH_WORD.matcher(Objects.requireNonNull(phrase));
         StringBuilder result = new StringBuilder();

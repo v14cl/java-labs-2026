@@ -2,7 +2,6 @@ package edu.java2026.lab09;
 
 import java.util.Objects;
 
-/** Bounded linked ring. One spare node distinguishes an empty ring from a full ring. */
 public final class RingBuffer<T> {
     private static final class Node<E> {
         E value;

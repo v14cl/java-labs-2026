@@ -1,6 +1,5 @@
 package edu.java2026.lab01;
 
-/** List number 16 corresponds to simple variant 6. */
 public final class PrimeSearch {
     private PrimeSearch() {}
 
@@ -19,7 +18,6 @@ public final class PrimeSearch {
         return count;
     }
 
-    /** On ties returns the smallest prime. No primes exist for limits below 2. */
     public static int find(int limit) {
         if (limit < 2) throw new IllegalArgumentException("n must be at least 2");
         int best = 2;
@@ -29,7 +27,7 @@ public final class PrimeSearch {
                 int count = countBinaryOnes(candidate);
                 if (count > bestCount) { best = candidate; bestCount = count; }
             }
-            if (candidate > limit - 2) break; // Avoid integer overflow at Integer.MAX_VALUE.
+            if (candidate > limit - 2) break;
         }
         return best;
     }

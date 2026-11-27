@@ -8,7 +8,6 @@ import java.util.function.Consumer;
 public final class MessagePipeline {
     private MessagePipeline() {}
 
-    /** Five daemon producers, two daemon translators; the caller consumes exactly count messages. */
     public static void run(int count, Consumer<String> output) throws InterruptedException {
         if (count <= 0) throw new IllegalArgumentException("Message count must be positive");
         Objects.requireNonNull(output);
