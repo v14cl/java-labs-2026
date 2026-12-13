@@ -1,9 +1,14 @@
 package edu.java2026.lab01;
 
+import java.util.Arrays;
 import java.util.Scanner;
 
 public final class Main {
     public static void main(String[] args) {
+        if (args.length > 0 && args[0].equals("--hard")) {
+            HotReloadDemo.main(Arrays.copyOfRange(args, 1, args.length));
+            return;
+        }
         Scanner scanner = new Scanner(System.in);
         System.out.println("List number 16, variant 6. Find a prime <= n with the most binary ones.");
         while (scanner.hasNextLine()) {

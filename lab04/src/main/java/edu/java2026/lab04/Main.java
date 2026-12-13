@@ -2,6 +2,10 @@ package edu.java2026.lab04;
 
 public final class Main {
     public static void main(String[] args) {
+        if (args.length > 0 && args[0].equals("--hard")) {
+            HardTasks.run();
+            return;
+        }
         Bus bus = new Bus(30);
         Taxi taxi = new Taxi(4);
         FireEngine fireEngine = new FireEngine(6);
